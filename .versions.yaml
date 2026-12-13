@@ -1,7 +1,7 @@
 # Single source of truth for toolchain versions, read by the Makefile and CI.
 # A version that appears only in a Makefile recipe or only in a workflow step
 # is a bug: the two drift, and "works on my machine" stops being reproducible.
-go: 1.27.4
+go: 1.27.5
 golangci-lint: v2.15.0
 govulncheck: v1.10.0
 actionlint: v1.7.12
