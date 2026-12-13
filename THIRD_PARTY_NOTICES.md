@@ -35,7 +35,7 @@ licenses and attributions are reproduced here.
 | `modernc.org/libc` | v1.80.1 | BSD-3-Clause |
 | `modernc.org/mathutil` | v1.7.1 | BSD-3-Clause |
 | `modernc.org/memory` | v1.12.1 | BSD-3-Clause |
-| `modernc.org/sqlite` | v1.63.0 | BSD-3-Clause |
+| `modernc.org/sqlite` | v1.64.0 | BSD-3-Clause |
 
 ## Embedded assets (1)
 
